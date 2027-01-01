@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f7fb">
+<title>Yahoo!カレンダーからの移行手順｜365.</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.72 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;color:#151d38;background:#f6f7fb;scroll-padding-top:5.5em}
+body,h1,h2,p,figure{margin:0}a{color:#2b49aa;text-underline-offset:.23em}
+main,header,footer,nav div{max-width:940px;margin:auto;padding:0 20px}
+header{padding-top:22px;padding-bottom:20px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:1.25em}
+.brand a{color:inherit;display:flex;align-items:center;gap:12px;text-decoration:none;font-size:.875rem;font-weight:600}
+.logo{font:900 1.8rem/1 Arial,sans-serif;letter-spacing:-.06em}.logo b{color:#ea4337}
+.tag{font-size:.78rem;border-radius:6px;background:#e5eafa;color:#334a91;padding:.2em .65em;font-weight:600}
+h1{font-size:clamp(1.26rem,5.5vw,2.2rem);line-height:1.45;letter-spacing:-.035em;text-wrap:balance}
+header p{font-size:.94rem;color:#4a5269;margin-top:.55em}
+nav{position:sticky;top:0;z-index:2;background:#f6f7fbf7;border-bottom:1px solid #dee2ef}
+nav div{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding-bottom:10px;padding-top:9px}
+nav a{text-align:center;text-decoration:none;min-height:44px;display:grid;align-content:center;font-size:.9rem;font-weight:650;border-radius:12px;color:#3a435b;background:#e7eaf3}
+nav a[aria-current]{color:white;background:#253b87}
+section{margin:18px 0;background:white;border:1px solid #e6e8f0;border-radius:24px;display:grid;align-items:center;grid-template-columns:1fr 1fr;padding:32px;gap:22px}
+h2{font-size:clamp(1.14rem,4vw,1.58rem);line-height:1.5;letter-spacing:-.025em;display:flex;align-items:center;gap:10px}
+h2 span{display:inline-grid;place-items:center;border-radius:50%;background:#253b87;color:#fff;font:bold 1.05rem/1 Arial;width:2em;flex:none;height:2em}
+section p{margin-top:.8em;color:#3d4761}strong{color:#172657}section small{color:#55627b;display:block;margin-top:.7em;font-size:.88rem}
+figure{width:min(100%,260px);margin:auto}
+.shot{display:block;position:relative;box-shadow:0 8px 20px #0e1f521c;border-radius:12% / 5.55%}
+img{display:block;width:100%;height:auto;border-radius:inherit}
+.shot:after{content:"";position:absolute;top:var(--y);height:var(--h);left:3%;width:94%;border:2px solid #ffd054;border-radius:18px;box-sizing:border-box;box-shadow:0 0 0 2px #070e3170}
+figcaption{text-align:center;color:#5b657c;font-size:.8rem;margin-top:10px}
+aside{margin:36px auto}
+aside h2{margin:0 0 14px}
+details{border-top:1px solid #d9deeb;padding:14px 0}
+summary{font-weight:650;cursor:pointer}
+details p{margin:8px 10px;color:#414d66}
+footer{padding-bottom:50px;font-size:.87rem;color:#59647c}
+footer a{display:inline-block;margin:10px 18px 0 0}
+@media(max-width:650px){
+main,header,nav div,footer{padding-inline:14px}
+section{padding:19px 16px 14px;grid-template-columns:1fr;gap:16px;margin:14px 0;border-radius:20px}
+section p{font-size:.96rem;margin-top:8px}
+figure{width:min(75%,max(175px,30svh))}
+nav a{font-size:.83rem}
+header{padding-top:18px;padding-bottom:8px}
+.brand{margin-bottom:16px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><a href="../"><span class="logo">365<b>.</b></span>使い方ガイド</a><span class="tag">1.1 ｜ 試験導入</span></div>
+<h1>Yahoo!カレンダーからの移行</h1>
+<p>このページを開いたまま365.に戻ると、手順を見比べられます。元の予定はそのまま残ります。</p>
+</header>
+<nav aria-label="手順を選ぶ"><div>
+<a href="#settings" aria-current="step">1 設定</a><a href="#login">2 ログイン</a><a href="#scan">3 読み取り</a><a href="#review">4 追加</a>
+</div></nav>
+<main>
+<section id="settings"><div>
+<h2><span>1</span>移行画面を開く</h2>
+<p>365.の右上にある歯車をタップ。設定の中の<strong>「他のカレンダーから移行」</strong>を選びます。</p>
+<small>すでに移行画面を開いている方は、<a href="#login">手順2へ</a>。</small>
+</div>
+<figure><a class="shot" style="--y:80.8%;--h:7.3%" href="Settings.webp"><img src="Settings.webp" width="1179" height="2556" alt="365.の設定。スタンプの背景色の下にある「他のカレンダーから移行」"></a><figcaption>画像をタップすると拡大できます</figcaption></figure>
+</section>
+<section id="login"><div>
+<h2><span>2</span>Yahoo!にログイン</h2>
+<p><strong>「Yahoo!の予定をまとめて読み取る」</strong>をタップ。365.内で開くYahoo!の画面で、予定を入れたときのIDでログインします。</p>
+<small>月を自動で切り替えるため、365.内で開きます。Safariでログイン済みでも、もう一度ログインが必要な場合があります。</small>
+</div>
+<figure><a class="shot" style="--y:31.6%;--h:7.3%" href="Start.webp"><img src="Start.webp" width="1179" height="2556" alt="移行画面の上部にある「Yahoo!の予定をまとめて読み取る」ボタン"></a><figcaption>カレンダーへのアクセスを求められたらフルアクセスを許可します</figcaption></figure>
+</section>
+<section id="scan"><div>
+<h2><span>3</span>自動で読み取る</h2>
+<p>ログイン後は<strong>365.を開いたまま</strong>お待ちください。過去12か月と今月から36か月、最大48か月を順に確認します。</p>
+<small>「ここまでの予定を見る」を押すと途中で終了します。完了すると確認画面に切り替わります。</small>
+</div>
+<figure><a class="shot" style="--y:45.8%;--h:15.4%" href="Progress.webp"><img src="Progress.webp" width="1179" height="2556" alt="読み取り中の進み具合。48か月のうち18か月を確認した例"></a><figcaption>この時点では予定は追加されません</figcaption></figure>
+</section>
+<section id="review"><div>
+<h2><span>4</span>確認して追加</h2>
+<p>読み取った期間と保存先、予定の内容を確認します。下の<strong>「○件を追加」</strong>をタップし、最後に<strong>「追加する」</strong>を選びます。</p>
+<small>「要確認」があれば予定をタップして修正します。すでにある同じ予定は重ねて追加しません。</small>
+</div>
+<figure><a class="shot" style="--y:88.5%;--h:6.9%" href="Review.webp"><img src="Review.webp" width="1179" height="2556" alt="予定を確認。日付、時刻、終日を確認して下の「3件を追加」を押す例"></a><figcaption>予定の横のチェックを外すと、追加の対象から外れます</figcaption></figure>
+</section>
+<aside>
+<h2>うまくいかないとき</h2>
+<details><summary>予定が見つからない</summary><p>Yahoo! JAPAN IDと、確認画面の「読み取った期間」を確認してください。Yahoo!の月表示に出ない予定や、LINEカレンダーだけにある予定は読み取れません。繰り返しの予定は読み取れた日付だけを追加します。</p></details>
+<details><summary>途中で止まった</summary><p>通信状態を確認し、365.の移行画面からもう一度お試しください。追加済みの予定は照合されます。予定の名前や時刻を変えた場合は、追加前にご確認ください。</p></details>
+<details><summary>カレンダーへのアクセスを許可したい</summary><p>iPhoneの「設定」から「アプリ」→「365.」→「カレンダー」を開き、フルアクセスを許可します。保存済みの予定との照合と、新しい予定の追加に使います。</p></details>
+</aside>
+</main>
+<footer>画像は365. バージョン1.1での操作例です。予定はすべて架空です。<br><a href="../support/">移行について問い合わせる</a><a href="../privacy/">プライバシーポリシー</a></footer>
+<script>
+const links = Array.from(document.querySelectorAll('nav a'));
+const steps = links.map(a=>document.querySelector(a.hash));
+function mark(){
+ const n=steps.reduce((k,s,i)=>s.getBoundingClientRect().top<=innerHeight*.4?i:k,0);
+ links.forEach((a,i)=>{if(i===n)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')});
+}
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+</script>
+</body>
+</html>
